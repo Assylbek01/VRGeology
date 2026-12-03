@@ -797,6 +797,158 @@ MonoBehaviour:
     m_Localized: Safety techniques during drilling
     m_Metadata:
       m_Items: []
+  - m_Id: 29000000000000000
+    m_Localized: "Module 1. Preparation for field work"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000001
+    m_Localized: "Step 1. Safety briefing"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000002
+    m_Localized: "Step 2. Selecting and checking PPE"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000003
+    m_Localized: "Step 3. Technical task and maps"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000004
+    m_Localized: "Step 4. Preparing equipment"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000005
+    m_Localized: "Step 5. Checking the portable analyzer"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000006
+    m_Localized: "Step 6. Checking the GPS navigator"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000007
+    m_Localized: "Step 7. Radio check"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000008
+    m_Localized: "Hello! Let's begin the preparation for field geological work. Every field trip starts with safety procedures."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000009
+    m_Localized: "Proceed to the table."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000010
+    m_Localized: "Open and sign the safety briefing log."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000011
+    m_Localized: "Approach the rack with personal protective equipment."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000012
+    m_Localized: "Put on the high-visibility vest and safety boots."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000013
+    m_Localized: "Take the field bag."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000014
+    m_Localized: "Then take a hard hat."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000015
+    m_Localized: "Carefully inspect its shell for cracks, and if there are no defects, put it on your head."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000016
+    m_Localized: "Frame is intact. No cracks. Ready for use."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000017
+    m_Localized: "Take the technical task and the route map."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000018
+    m_Localized: "Study the sampling points and put the documents in the field bag."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000019
+    m_Localized: "Task #45. \"Severny\" area. Route survey."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000020
+    m_Localized: "Pack your field bag."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000021
+    m_Localized: "Carefully stow the geological hammer, transit compass, and field diary so they are securely fixed and do not rattle or shift while walking."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000022
+    m_Localized: "Also take the measuring tape, 10x folding geological loupe, white calico sample bags, permanent marker with labels and tags for sample marking, and camera from the table and place them in the bag \u2014 you will need them on the route."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000023
+    m_Localized: "Take the portable rock analyzer and press the power button."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000024
+    m_Localized: "Then take the calibration sample."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000025
+    m_Localized: "Firmly press the nozzle of the device against the standard and start a test scan to ensure sensor functionality and measurement accuracy."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000026
+    m_Localized: "Wait for the beep and check the results on the display."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000027
+    m_Localized: "Calibration passed. Sensor is functional."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000028
+    m_Localized: "Take the GPS navigator and turn it on."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000029
+    m_Localized: "Wait for satellite lock and check the battery level."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000030
+    m_Localized: "Satellites found. Battery 100%. Coordinates locked."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000031
+    m_Localized: "Going on a route without navigation is prohibited."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000032
+    m_Localized: "Attach the navigator to your belt."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000033
+    m_Localized: "The final, yet most important step is checking communications. Turn on the radio, tune to the working channel, and call the base."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000034
+    m_Localized: "Base is online, reading you loud and clear."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000035
+    m_Localized: "Signal is stable. Base connection confirmed."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000036
+    m_Localized: "Attach the radio to the vest mount."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 29000000000000037
+    m_Localized: "Preparation is fully complete. All personal protective equipment is on, gear is packed, and instruments and radio communications have been checked. You are ready to start the route."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

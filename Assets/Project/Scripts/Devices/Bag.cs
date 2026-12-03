@@ -18,6 +18,9 @@ public class Bag : MonoBehaviour, IDevice
     public event Action OnFilled;
     public event Action OnTakeableTaken;
     public event Action OnCleared;
+    public event Action<Takeable> OnItemTaken;
+
+    public bool Contains(Takeable takeable) => takeables.Contains(takeable);
 
 
     void OnTriggerEnter(Collider other)
@@ -25,7 +28,9 @@ public class Bag : MonoBehaviour, IDevice
         if (isFull)
             return;
 
-        if (other.TryGetComponent(out Takeable takeable))
+        // Коллайдер может висеть на дочернем объекте модели — ищем Takeable вверх по иерархии
+        var takeable = other.GetComponentInParent<Takeable>();
+        if (takeable && !takeables.Contains(takeable))
             Take(takeable);
     }
 
@@ -37,6 +42,7 @@ public class Bag : MonoBehaviour, IDevice
 
         int index = takeables.Count - 1;
         PlaceTakeable(takeable.transform, models[index]);
+        OnItemTaken?.Invoke(takeable);
 
         if (models.Length == takeables.Count)
         {

@@ -1,5 +1,6 @@
 using Cysharp.Threading.Tasks;
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace TaskSystem
@@ -14,6 +15,10 @@ namespace TaskSystem
     {
         [SerializeField] private Collider[] _expectedColliders;
         [SerializeField] private TriggerZoneTaskMode _triggerZoneTaskMode;
+        [Tooltip("Для TriggerEnter: засчитать сразу, если ожидаемый объект уже в зоне на старте задачи")]
+        [SerializeField] private bool _completeIfAlreadyInside;
+
+        private readonly HashSet<Collider> _inside = new HashSet<Collider>();
 
         private bool isTriggered;
         private bool isTaskStarted;
@@ -23,6 +28,12 @@ namespace TaskSystem
             base.BeforeStart();
             isTriggered = false;
             isTaskStarted = true;
+
+            if (_completeIfAlreadyInside && _triggerZoneTaskMode == TriggerZoneTaskMode.TriggerEnter)
+            {
+                _inside.RemoveWhere(c => !c || !c.enabled || !c.gameObject.activeInHierarchy);
+                if (_inside.Count > 0) isTriggered = true;
+            }
         }
 
         public override async UniTask Execute()
@@ -38,6 +49,7 @@ namespace TaskSystem
 
         private void OnTriggerEnter(Collider other)
         {
+            if (IsExpectedCollider(other)) _inside.Add(other);
             if (!isTaskStarted) return;
 
             if (_triggerZoneTaskMode != TriggerZoneTaskMode.TriggerEnter) return;
@@ -46,6 +58,7 @@ namespace TaskSystem
 
         private void OnTriggerExit(Collider other)
         {
+            _inside.Remove(other);
             if (!isTaskStarted) return;
 
             if (_triggerZoneTaskMode != TriggerZoneTaskMode.TriggerExit) return;

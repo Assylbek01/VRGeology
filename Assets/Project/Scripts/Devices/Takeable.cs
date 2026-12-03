@@ -12,12 +12,13 @@ public class Takeable : MonoBehaviour
     [SerializeField] private Collider[] colliders;
     public void Taken()
     {
-        interactable.enabled = false;
-        returnable.enabled = false;
-        outline.enabled = false;
-        rgb.isKinematic = true;
+        if (interactable) interactable.enabled = false;
+        if (returnable) returnable.enabled = false;
+        if (outline) outline.enabled = false;
+        if (rgb) rgb.isKinematic = true;
 
+        if (colliders == null) return;
         foreach (Collider col in colliders)
-            col.enabled = false;
+            if (col) col.enabled = false;
     }
 }

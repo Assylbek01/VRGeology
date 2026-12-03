@@ -10,6 +10,8 @@ public class XRF : MonoBehaviour
     [SerializeField] private XRBaseInteractable grab;
     [SerializeField] private AudioClip successSound;
     [SerializeField] private AudioClip canceledSound;
+    [Tooltip("Необязательно: если задано, сканирование работает только после включения прибора")]
+    [SerializeField] private BigDreamLab.PoweredDevice power;
     public event Action OnSearchingStarted;
     public event Action OnSearchingFinished;
     public event Action OnScanningCanceled;
@@ -82,6 +84,10 @@ public class XRF : MonoBehaviour
 
     private void StartScanning(ActivateEventArgs args)
     {
+        // Первое нажатие курка включает прибор — сканирование не запускаем
+        if (power && !power.IsReady)
+            return;
+
         if (lastResearchable)
         {
             isScanning = true;
