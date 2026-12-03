@@ -1,0 +1,3 @@
+Кастомный эдитор для [[TaskSystem]]
+Выполняет стандартную отрисовку (<font color ="cyan">DrawDefaultInspector()</color>), и выводит превью задачи, чтобы можно было быстро и удобно менять заголовки и описания задач.  Выводит задачу из списка <font color="cyan">Tasks</cyan> по индексу <font color="cyan">Task Index</color>. Так же рисует кнопку <font color="cyan">SetAudio</cyan>, которая вызывает метод <font color="cyan">SetAudio(true)</cyan> у [[TaskData]]
+![[Pasted image 20250702141245.png]]

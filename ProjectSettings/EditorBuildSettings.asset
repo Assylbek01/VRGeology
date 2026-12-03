@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Project/Scenes/InitialScene.unity
+    guid: 967a79b7311791d45828806e3f663b92
+  - enabled: 1
+    path: Assets/Project/Scenes/Menu.unity
+    guid: 60b7530ed0eea6643b11f2d60bfde860
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module1/Gamma logging.unity
+    guid: 9177ddc718a44a94fa5d8b3f71aaf729
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module1/Seismic survey land.unity
+    guid: 7153f9ff70a942c40ab3c4e737af652f
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module1/Seismic survey sea.unity
+    guid: 2d779ce0ab759a04787e354ebf781844
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module1/SPEPRMS.unity
+    guid: 3b6b82e815f270448b58a6263197dbab
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module1/Well drilling land(oil).unity
+    guid: 8b0ffb18f77e17642a614211a1041685
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module1/Well drilling sea.unity
+    guid: 908fbc24ba668ed4eaa56506ffa6c549
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module2/1 Outcrop coordinates.unity
+    guid: 941c4ae215c22474c955ec08a42d94d3
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module2/2 Geological routes.unity
+    guid: 06e017a2022deda44afde7717529bbca
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module2/3 Ditch documentation.unity
+    guid: 323ac62656194df4ebbe390d770398ec
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module2/4 Pit documentation.unity
+    guid: abca45e0db63973498f04d18e4d1c128
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module2/5 Well drilling land.unity
+    guid: 5855e37d56b21d04d8cc936ff4745e87
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module2/5.1 InspectCore.unity
+    guid: c0dbf813b76328846a9feff0e523c3a3
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module3/1 Introductory briefing.unity
+    guid: 56b2310f8ee6fa64ea731c82aedfed94
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module3/2 Safety equipment.unity
+    guid: 93babc51332bc0e4abd93ddfc1d5cd8e
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module3/3 Site inspection.unity
+    guid: 765afcb4cb57d61478f54c6f5e88f51c
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module3/4 Response violations.unity
+    guid: 3c06eeb10c478194dbe29dec3a95fa52
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module3/5 Atmosphere check.unity
+    guid: dd335c6c4f4908e46a328558824571bb
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module3/6 Briefing completion.unity
+    guid: 1cddbf1b322d5c44084efce8a3439c16
+  - enabled: 1
+    path: Assets/Project/Scenes/Acts/Module3/7 Geological hammer.unity
+    guid: 38420d852933a7c44908e400bc5a45a5
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/Office.unity
+    guid: c3c187b68f1193642960d5593689c2ad
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/DrillingRig.unity
+    guid: 021aa968f9073a14683bce944982d35d
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/Sea(platform).unity
+    guid: 81c924a65fa1cf54d804fde1d1535d5d
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/Sea(boat).unity
+    guid: 360c9a4be874a184a932bffbdf7839a8
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/Environment 1.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/Environment 2.unity
+    guid: fe014daaed7c9e743b6129afe49bfe7f
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/Environment 3.unity
+    guid: 949c1bcace7a74d49ad7c6f2d1795b3b
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/DressingRoom.unity
+    guid: 59ed0681c1335ec44b7000b723af0773
+  - enabled: 1
+    path: Assets/Project/Scenes/Environments/CoreStorage.unity
+    guid: 77b1d982ad868234fbddbd785582bec6
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: bfa1182bd221b4ca89619141f66f1260, type: 2}
+    Unity.XR.WindowsMR.Settings: {fileID: 11400000, guid: dc5a169419fa04987b057f65238cf3ba, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 9bec1ce6a03ccba4b9a8215241b32e63, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: a49cadc1a815591479693b955ccf08c1, type: 2}
+    com.unity.addressableassets: {fileID: 11400000, guid: 308c651f22ff4b94eb251314aa072db1, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 985fdffee33a5944396199c6b7145dd4, type: 3}
+    com.unity.localization.settings: {fileID: 11400000, guid: bc8a99abb5c5fb6418dec3a388fc2e10, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 1a4c68ca72a83449f938d669337cb305, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: a9a6963505ddf7f4d886008c6dc86122, type: 2}
+  m_UseUCBPForAssetBundles: 0

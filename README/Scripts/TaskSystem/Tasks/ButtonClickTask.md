@@ -1,0 +1,2 @@
+При выполнении ждет нажатия на кнопку. Если включен <font color="cyan">AffectInteractable</color> то в <font color="cyan">BeforeStart</color> будет сделано "button.interactable = true" а в <font color="cyan">CompleteTask</color> - "button.interactable = false"
+![[Pasted image 20250702144828.png]]
