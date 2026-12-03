@@ -1,0 +1,582 @@
+fileFormatVersion: 2
+guid: 7e579fa565ddb0c4298cdf67b8848725
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Body.001
+    second: {fileID: 2100000, guid: 5cc090c78e35db74aba126d8d358c1a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metall.003
+    second: {fileID: 2100000, guid: 7c6b69b5954276a4c9b46cf982d2d961, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tros.001
+    second: {fileID: 2100000, guid: 6de7b0fd205979144ab9c2b2f9c04074, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black
+    second: {fileID: 2100000, guid: 8c06a40cc680d1c40a1be09fc75c1cb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_metal_mtl
+    second: {fileID: 2100000, guid: 74f39cdb71d5e714cbd376e206ce9706, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_metal_mtl.002
+    second: {fileID: 2100000, guid: dc703bd0196b49f4fa72f8ba9863eb67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: black_metal_mtl.003
+    second: {fileID: 2100000, guid: 3ae351b0efe14bc4884d8175dcd4e2ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bochka_mtl
+    second: {fileID: 2100000, guid: ea3c0a8995fb75e4babc776c96b963f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: box_mtl
+    second: {fileID: 2100000, guid: 22bd617dcfe6ce940b0189e6419112f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: buttoms2
+    second: {fileID: 2100000, guid: 69a2a59445acdc841bd5fe6fe2c98b44, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: buttoms_2
+    second: {fileID: 2100000, guid: 4f3525568edac56449d3a89f462fc4ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: detal_wheels_krepezh
+    second: {fileID: 2100000, guid: 99ea5cc75ef5a77419c01939af8cd49a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: detal_wheels_krepezh.004
+    second: {fileID: 2100000, guid: 2a1d3c05c8bb35745bdfcaa844fc4d09, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: detal_wheels_krepezh.005
+    second: {fileID: 2100000, guid: 7bb11fbff74858b4b83b4a4ce92f0417, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dick2_mtl
+    second: {fileID: 2100000, guid: 7d8b1d480e0e3164a8e8e2516f451d7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dick2_mtl.004
+    second: {fileID: 2100000, guid: d2ecd508afdfb4741a80377f4d4abcf1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: dick2_mtl.005
+    second: {fileID: 2100000, guid: 2e5a81762640a1642b8ddb4c4ae1e386, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: disk1_mtl
+    second: {fileID: 2100000, guid: a565df095184bd8428199d5526b2ac3a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: disk1_mtl.004
+    second: {fileID: 2100000, guid: eec3f49b1c1cb8641858ab5e2c26a660, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: disk1_mtl.005
+    second: {fileID: 2100000, guid: 9eef20e288a814e48bf77a92e37fe3d7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fabric_mtl
+    second: {fileID: 2100000, guid: 833d316cdcefb964ea4b29d10fee4d13, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: fara_mtl_wheel
+    second: {fileID: 2100000, guid: 38d622fd457f17945b829d732b7c970d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass_lobovoe_mtl
+    second: {fileID: 2100000, guid: 50780a99d3c4c2847ad6882109d4c002, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: korobka_peredach
+    second: {fileID: 2100000, guid: b3c6e3fa1202c084b9f5ba33a15708f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1
+    second: {fileID: 2100000, guid: 100a80bc76177e84f93c2b087fd8e2ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: light_mtl
+    second: {fileID: 2100000, guid: 969c1b3c37dd98d4ba683ba432477af4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mirror
+    second: {fileID: 2100000, guid: 926759a5fb31f334583200ebfe7fb83f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: old_fara1
+    second: {fileID: 2100000, guid: fa90417778301664eac419ac65905fcc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: old_mirror
+    second: {fileID: 2100000, guid: 489581f6ab514794a9b8cadaf162e7ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: panel_mtl
+    second: {fileID: 2100000, guid: 1b69820d30ec6db4b9487efe556b038a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: pedali
+    second: {fileID: 2100000, guid: 95e9d4919ece39b44a14d0842ad2dc85, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: perekluchatel
+    second: {fileID: 2100000, guid: efdbea645d5e29e4ca89cdb682e1efdd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phone_btns_mtl
+    second: {fileID: 2100000, guid: c8d791019d07a934b92675ff0eeae1f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: plastic_mtl
+    second: {fileID: 2100000, guid: 4ce390fee01d76e40be942f18bc66909, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_door_mtl
+    second: {fileID: 2100000, guid: dc5aaacf86ad1fd41855ce7cd0e054a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: roul_mtl
+    second: {fileID: 2100000, guid: fc0c45f723b885f4aa802c1bd97478b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rychag_mtl
+    second: {fileID: 2100000, guid: 2e7ee6d59c7b4484ebd332597a1ef5e9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: setka2
+    second: {fileID: 2100000, guid: 670859c7b24403149a9ada87a5adbe5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: skin_black_mtl
+    second: {fileID: 2100000, guid: f1d17791c878a7242899863e82331624, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: speed_circle
+    second: {fileID: 2100000, guid: 1dce1c5253488224fbf368a07e611bbc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: speed_display_mtl
+    second: {fileID: 2100000, guid: 18c29dec35e39de41ad8cd869871e9f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tablo
+    second: {fileID: 2100000, guid: 5f9394a9b8cbe754fab891e39b5c2c09, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheel_black_mtl
+    second: {fileID: 2100000, guid: a1b80497c84fbad4ab52122584d1f6cb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheel_black_mtl.002
+    second: {fileID: 2100000, guid: 7e86d02d8c27dc045bf80d91e4186f7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheel_black_mtl.004
+    second: {fileID: 2100000, guid: 3ede4f30ebb42614c91d2263d4187d0b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheels_detal
+    second: {fileID: 2100000, guid: 500a738ca9afc214db224f904a52c21d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheels_detal.002
+    second: {fileID: 2100000, guid: 10412a9e744efb54f8153962489ecd6d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheels_detal.004
+    second: {fileID: 2100000, guid: 1a3e141e212a29e499b536bb8dae16dc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_cabina
+    second: {fileID: 2100000, guid: 9a1d9bea54a28394784d714f1fe8780b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white_tyagach
+    second: {fileID: 2100000, guid: 68e93b943b3f63d4e8b0ca633dbb6981, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: box floor_lambert1_AlbedoTransparency
+    second: {fileID: 2800000, guid: 8bfb784ebb0f1bd448336281d62dfd02, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: box floor_lambert1_Normal
+    second: {fileID: 2800000, guid: 8999b72e84cb4da40ab3f273574dfa13, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: buttoms2_buttoms2_AlbedoTransparency
+    second: {fileID: 2800000, guid: b22f4497602a22b40ae995346a922210, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: buttoms_buttoms_2_AlbedoTransparency
+    second: {fileID: 2800000, guid: 87f3abb85fee7a440b4543968c50073b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: buttoms_buttoms_2_Normal
+    second: {fileID: 2800000, guid: c8e96c44200b7d346adc4db25c1a8780, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: cabina_black_AlbedoTransparency
+    second: {fileID: 2800000, guid: 94475053e8d6e864ba16655685c31982, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: cabina_black_Normal
+    second: {fileID: 2800000, guid: cc7f3cf02fcbd8a4abb1bb05c9d70a63, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: cabina_black_metal_mtl_Normal
+    second: {fileID: 2800000, guid: 59d4a0133da209f4b85a5be8fa91a652, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: cabina_white_cabina_AlbedoTransparency
+    second: {fileID: 2800000, guid: d3c12b8e8c56a0e4d919cef16697c966, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: cabina_white_cabina_Normal
+    second: {fileID: 2800000, guid: 91c96b3e9a128744e82fc7b02abe7838, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: fara_fara_mtl_wheel_AlbedoTransparency
+    second: {fileID: 2800000, guid: 373a24ecf23b6a1489df516ecc9cf524, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: fara_fara_mtl_wheel_Normal
+    second: {fileID: 2800000, guid: 8f10ff0e3ffc8d2459563a3f374b7adb, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: korobka peredach_korobka_peredach_AlbedoTransparency
+    second: {fileID: 2800000, guid: b5d32340facb7bf4cb3e2e92b1f54b71, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: korobka peredach_korobka_peredach_Normal
+    second: {fileID: 2800000, guid: cc729c7053c476146bc032debe504277, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kreslo_lambert1_AlbedoTransparency
+    second: {fileID: 2800000, guid: 8f5bfa9fee33c7041b98aad4fcda9af1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kreslo_lambert1_Normal
+    second: {fileID: 2800000, guid: e5b7f06f40492164391516d81afa1f38, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kreslo_plastic_mtl_AlbedoTransparency
+    second: {fileID: 2800000, guid: 56017552c1a5ed24499e1495f96bd7e2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kreslo_plastic_mtl_Normal
+    second: {fileID: 2800000, guid: 9edd640c7d49fa543b40ec127c5f48c7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kreslo_skin_black_mtl_AlbedoTransparency
+    second: {fileID: 2800000, guid: 5f86f5320f4538147ab52a188e245da8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: kreslo_skin_black_mtl_Normal
+    second: {fileID: 2800000, guid: 5f8cf07e076120443bc071a66c1b01b6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: metal black_black_metal_mtl_AlbedoTransparency
+    second: {fileID: 2800000, guid: fbef7c9ac685e2347b6e46266950d3ee, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: metal black_black_metal_mtl_Normal
+    second: {fileID: 2800000, guid: 4daa7da630ee53f41b4a202e38d5464d, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: mtl_light_cabina
+    second: {fileID: 2800000, guid: bbf9391c4fc4ad24f8a521044596b7c5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: mtl_old_cabina
+    second: {fileID: 2800000, guid: c641518c83b29fc478f8be39780dad46, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: mtl_perecluch
+    second: {fileID: 2800000, guid: 98f7854ab360ef548aa52e15249bd09b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: mtl_speed
+    second: {fileID: 2800000, guid: 54091b04e8308d5448b350fd8cc8bde5, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: mtl_speed_display
+    second: {fileID: 2800000, guid: 10e18e8fc6bd6684cbaafc9c25801ad6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: mtl_tablo
+    second: {fileID: 2800000, guid: 461b800a8cabe7b4d992c3057ca16ca3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: panel_black_metal_mtl_AlbedoTransparency
+    second: {fileID: 2800000, guid: d78274e1b573ddb4da42d625c42c06aa, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: panel_black_metal_mtl_Normal
+    second: {fileID: 2800000, guid: 144643eaf10164e4ca2e301295b0f766, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: pedali_lambert1_AlbedoTransparency
+    second: {fileID: 2800000, guid: 4d53ffd37397f364394aa02afff8e016, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: pedali_lambert1_Normal
+    second: {fileID: 2800000, guid: acdcb14e2bba6a54bad9f2a1cc3c2f5f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: roul_black_metal_mtl_AlbedoTransparency
+    second: {fileID: 2800000, guid: 0393fcf6ee838e24b9108c3f23a5d859, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: roul_black_metal_mtl_Normal
+    second: {fileID: 2800000, guid: fef921ef517510a40943ef00aab5a84f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: roul_lambert1_AlbedoTransparency
+    second: {fileID: 2800000, guid: 513d67b69510a9246bc543763684b7bd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: roul_lambert1_Normal
+    second: {fileID: 2800000, guid: 9d1180c53d461c74bbf295ea19675774, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: setka_panel_mtl_AlbedoTransparency
+    second: {fileID: 2800000, guid: 0de6a5a6cd66179458a6d166e399df4a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: txtre_phone
+    second: {fileID: 2800000, guid: b2fff1ad1d5de97458ae14c42bb4d2a9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel_cesterna_detal_wheels_krepezh_AlbedoTransparency
+    second: {fileID: 2800000, guid: bf618f2b1cddd4f4fb0ffef96ff35b23, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel_cesterna_detal_wheels_krepezh_Normal
+    second: {fileID: 2800000, guid: 7da4769781fd82745b4df0acfe6f7690, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel_cesterna_wheels_detal_AlbedoTransparency
+    second: {fileID: 2800000, guid: ae5ec32be0f07f4429d95f3e9b5bacaa, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel_cesterna_wheels_detal_Normal
+    second: {fileID: 2800000, guid: 1104eb70286cfe04d9eeab682e097cb6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel_metal_wheel_mtl_AlbedoTransparency
+    second: {fileID: 2800000, guid: 42cbb98c71d86a742bc8ddf1d8fbecda, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel_wheel_black_mtl_AlbedoTransparency
+    second: {fileID: 2800000, guid: 31c341fa7e752b34285bf4c88f01bfd1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel_wheel_black_mtl_Normal
+    second: {fileID: 2800000, guid: 83b26045e4e345e40a478ca19889dd18, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Asset-Tables-en-US
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Asset-Tables-en-US
+  m_GUID: 3b5adbe653a13374fa2491de7f951525
+  m_SerializeEntries:
+  - m_GUID: 89119431d3e2a3f4da55d4de4b7eeae5
+    m_Address: Audios_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e1bf466f0292d114aa26e93693ace87e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 6c471f0c42a922640bd19fc59e3d851c, type: 2}
+    - {fileID: 11400000, guid: 73e62a3355c353a48bf20981f92992d4, type: 2}

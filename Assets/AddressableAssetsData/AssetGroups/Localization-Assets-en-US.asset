@@ -1,0 +1,1144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-Assets-en-US
+  m_EditorClassIdentifier: 
+  m_GroupName: Localization-Assets-en-US
+  m_GUID: 05a811edd9aabc64b8771e6bd702d2c8
+  m_SerializeEntries:
+  - m_GUID: 0215ab8fb306aa741af63fac468e1499
+    m_Address: Mark with aerosol can_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02cc39044ad0c1846a335e8de30de865
+    m_Address: SPE-PRMS calculation_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04057623268a2e049b28d69b8fb86891
+    m_Address: Watch seismic exploration_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 04db304b246811646a80492509bef749
+    m_Address: Check ditch coordinates_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 070921bfb812491478051ec1f04788e2
+    m_Address: PlaceTheTarp_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 075bf64d2605acf4581943db60d56de4
+    m_Address: Scanning cancelled_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 077b77a6f8cce2845a01be15dee504b3
+    m_Address: Clay_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 08c5a7d50efe8f74589fced00328e87d
+    m_Address: NetworkError_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a15dfd9e91b083428da0e0fcd7f9f5d
+    m_Address: Chip off sample_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a40b62c42d42c1408c6a405c7c3ee66
+    m_Address: Pebble_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0cd8ae54b7a7ff142b87c642e4d43f3b
+    m_Address: Well_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1369c541ede342241b9a7e441ee8a051
+    m_Address: Break the stone with a hammer_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 141a27ecffd5fdc4080e8f37fef69eb9
+    m_Address: Measure distance beetwen_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15aebdf9f85a05d4eb41c71d4833e824
+    m_Address: Activation_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 180f126a12391e0418731e8b0422f407
+    m_Address: Scanning successful_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 187025a32c80b9f47b4778128b44fde3
+    m_Address: Congratulations_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19609e2f01c3f93418984b96f487fecb
+    m_Address: Pull trigger_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1980b51d93e05e04eb276004e3d9ebcc
+    m_Address: Drilling safety_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a8f4c68ce99c55479d8dc30d2c6f57a
+    m_Address: Check pit coordinates_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1baa943064fb2b54b934943148db7a9a
+    m_Address: StartAnalyse_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f2b64c8622ff9e45a546eb7bc0c6bbd
+    m_Address: Sign_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20314cdcac5409d4d854920964f5ba97
+    m_Address: Scrub sample_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24f227c62fe3e4f4081c13dd44d4a3a3
+    m_Address: Seismic survey land_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25ab8299d76ab7044b6120c006458a35
+    m_Address: Briefing complete_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 265e5c76d3a24424ea531486ff23af87
+    m_Address: Match cards in cells_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2723c44f7233238448155f01224a154b
+    m_Address: Square_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 27d9f94b7dd8c734b9b300889695930d
+    m_Address: Skip_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2998156fcde1e9947a76b5a748f39bf0
+    m_Address: Abandoned tool_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2bad2ad5c539b2141b3b89c1305588fd
+    m_Address: Geology table_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e3a389724cd4db4c9023ed455fba1e8
+    m_Address: Check handle and head_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2ec08f0a11055c141aede0209280b512
+    m_Address: Q_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f9df13acb1d5234e9ea52079341d4ff
+    m_Address: Find an outcrop_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fc53b23729b17f43845ea1c76620c36
+    m_Address: Put in backpack_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fcdb0d0bf021d4419e85ee13f93977e
+    m_Address: Collect samples_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 305806e407cdb1541bb4d1eaff46d83f
+    m_Address: Liquid minerals_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 307d6bbd14367334784dff7241a983e6
+    m_Address: Get into pit_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30d6fed2bedfd66428764a6a3cf8f2b0
+    m_Address: Shot pit walls_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3489480a8f7d3ee4d91d1ca6fc1a688c
+    m_Address: Lower_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 34baf8cfd0cfdc54aa0b9884f733a00a
+    m_Address: Measure distance_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3642bbc5e3db28840aa610d809d6419e
+    m_Address: Observe_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36a8a3f6f5883f645a02f582ade0a67a
+    m_Address: Fill box_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3761cb5bb9429a8408aeafaca3b4019e
+    m_Address: Field modules_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a7d100876ebdee4196bdcd09994f6ab
+    m_Address: Granite_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b387eacc45828a45a105a92cb1878fa
+    m_Address: Go to zone_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 40d7ffc80ade6454e882f105f33aad60
+    m_Address: Scanning in progress_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 415b748b8d8d5804484fa58cf34759f0
+    m_Address: Selecting location_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 436377230198f4046be8898571f6dd9e
+    m_Address: Safety equipment_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44b0d3a5299e3c447a3111740d646f5c
+    m_Address: Make mark_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45d3fe3772e58f64e913878224ae39a6
+    m_Address: Ditch documentation_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45fd32719306968418369cb17ba30efd
+    m_Address: Take a sample_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 485669db43d484e4db6bb7db8bc88b61
+    m_Address: Scanning interrupted_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48613866c470e1f4fb95d6e91cf4b9f3
+    m_Address: Quartzite_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 499e3f8ddb1afe14783ba52ad62f5ba3
+    m_Address: Yield_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49ebad8bab9d8a841b482bfac3dd76c9
+    m_Address: Key checking_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ce03e4e923c3ba419ed59873f6f129a
+    m_Address: Violations_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e1cb95bb6cbaed4eba12898620bfa74
+    m_Address: Return_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 500576d7657aaef4cb4c584820562332
+    m_Address: Abandoned tool detected_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 502b4d74785b0e24aac2911c639ad4b4
+    m_Address: Measure layers_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 505f04865cd8aaa46b9ad8a24b06c25e
+    m_Address: Seismic survey sea_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 51f9746424ab3654bac31c59faeedd78
+    m_Address: Bring surface_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 53128aab0b090a849a7896417b8641fa
+    m_Address: Measure kerns_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54cde92c4b2f4814684dabc27cd49814
+    m_Address: Element_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5866f67d3acee6847828429ba8572c51
+    m_Address: Observe underground_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5956acca207b7f747985456133875ee5
+    m_Address: Take a picture_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5af66124ba9ec344495da769113ae9ae
+    m_Address: A_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b2eb441341396f459425d6cac7658c9
+    m_Address: Start drilling_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5c921793fea2099488b839f26bf3ca1d
+    m_Address: Mark_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 61ded5c4412a6ed4ab41c3da9422177e
+    m_Address: Measure height_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 676a71cf32f8c6d489d40af2bea3d119
+    m_Address: Go to car_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 69527a51ff200c847a96aab668888deb
+    m_Address: K _en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e1699e6bafa24d4488db3cbbfb04566
+    m_Address: LetsGo_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f4e6be8d72cc31458ed261ed16e9173
+    m_Address: Draw layers_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ffac38b22cda474e9d500551d55360c
+    m_Address: Restart_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7005b029029c6b34d88eba19f219ac18
+    m_Address: LongitudinalWaves_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 731775109b19a0045a9717ae7d7284b5
+    m_Address: Lens kern_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73896b47245b73c44b205b19bfbc5465
+    m_Address: Return to safe zone_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 73d127a55bc0c3c4387e8fa92b220ef7
+    m_Address: Put bag in backpack_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74249270e40f9254b9a3b66b59e0c4e7
+    m_Address: ToMenu_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 752a62cc5a203a84d943bb3ac6b0aaa8
+    m_Address: Return to menu_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 763e32827be565a4a84fca2000dd3192
+    m_Address: Find an outcrop and approach it_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 778247178a8a0a842b617c7950dadd8b
+    m_Address: Save locations_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77ab9cdec1da5294781d4ae9977ab11a
+    m_Address: Go to marked zone_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77e3e2160ae229048b99792c67dbc85a
+    m_Address: Geological exploration(mining) {text}_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7805296c78699f54a8f34d1e5e279260
+    m_Address: Go core storage_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 79cc59d7a7d708a49843a1c6e3cd11ef
+    m_Address: "\u03D5_en-US"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b8b27ad266da5d4095ada9088b7cc87
+    m_Address: Observe logging_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c50fba5c5c9d734fa97543749a85106
+    m_Address: Select category_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cb38154a89fb554bac805760b70da8d
+    m_Address: Measure distance first_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7cea930bd1143384b9b03403b788a7ae
+    m_Address: Introductory briefing_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e8afe75539ad7d4f845730859f2f3aa
+    m_Address: h_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f10c12e94745204ea01abb4739d98f2
+    m_Address: Mark bag_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ffc8e2ffddc151449e4fcf01e8bd795
+    m_Address: Tasks completed_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 802c2a8735fb3d94ebdaaf9bf4b9aa06
+    m_Address: Safety precautions {text}_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 805addbff42c558488b46eabf7619d04
+    m_Address: Yes_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82395ee71988ded4aa093bf2961eecf0
+    m_Address: Scrub sample to determine_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82a0ebf37547363479e905bd24aa62ac
+    m_Address: Kern marker values_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8373db6d648f968418e3dca78d7a95c4
+    m_Address: Sign log_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8473ee06fd9c1ca4b899fcabb8bd76e1
+    m_Address: Go underground_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 854a2aee55098f64dbae576f6a66749e
+    m_Address: Calculate_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85bd18d6018e6bb4786ee5974f5b67d6
+    m_Address: Match cards_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85cd65c5a7e648e4d9dc1d743c63a3ce
+    m_Address: Error_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8728e6458ec3c3e4984cfdbd41299454
+    m_Address: Please wait_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87a918841b90ac84698f2fcbb14eec58
+    m_Address: Use XRF on sample_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b37303f3df0b9447a8715bb77e9351e
+    m_Address: Cancel_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8edb59e1e3fe0a742828940cb99cb50f
+    m_Address: Mark kernbox_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f3181d9b5fc0d6449a0b208e510c5b9
+    m_Address: Fill kernbox_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92019f4aa1725c6498c255ca5d5e4bf3
+    m_Address: SolidMinerals_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93807155d8512a44cbc92f89d6a99f77
+    m_Address: Do not hold sample_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95eda064fcb536c4d9af4bdedd89f9f9
+    m_Address: Calculate azimuth_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 97bc2ff7955cf224da6fb3f60722e914
+    m_Address: LambWaves_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 988cca592240c8d43b34044de58d6d09
+    m_Address: Briefing complete returned_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9983701045b736d48acc0d34a41654d8
+    m_Address: Sandstone_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 99d882fd86ce545418224598d8477625
+    m_Address: Inspect sample_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d3064ec346083a4bbfc6ff544849219
+    m_Address: Inspect sample to determine_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d6d3eed1c79b0346bf0d1a19ece7a0f
+    m_Address: Draw ditch layers_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a0edc4a4e30e54240b1ee51929241bfa
+    m_Address: Meter_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a30eb0310ab306c45a7bd4da9ea01da6
+    m_Address: Next_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a64347fae0497914f8cdd870ad96f2a6
+    m_Address: Geological exploration(oil and gas) {text}_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7e7223cbee14c741af92fba73f313d5
+    m_Address: IncorrectKey_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a85dc342278f8664f80a8f712d67dc55
+    m_Address: Reserve volume_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab0f96794cb89f04db75d5683e7d2473
+    m_Address: Calculate reserves_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad145f57640735d44a4886bd60d4b1a5
+    m_Address: Hit the stone right angle_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae6aae87dac2a8043900552168778edd
+    m_Address: GasConcentration_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae7a8d6ffd1c3df4e9461ed1ad5a953a
+    m_Address: Obtain permission_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b025ff363972ef241b8b4048b569a551
+    m_Address: Return to surface_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1ab8d1cff85bfa42a80c47e41de8b3f
+    m_Address: Geological routes_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b1f473848ca7c534c88a5743e8eea224
+    m_Address: Wear equip_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3737c1b764b99f469279cf0c0007d58
+    m_Address: Launch_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4082cf21fa521e4681eddb406b2d009
+    m_Address: Welcome_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4fbbc3ea19f9594d84c2fd363c8dd13
+    m_Address: "\u03C1_en-US"
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6991b12abcaac249a35a5749ea602e4
+    m_Address: CheckAir_Violations_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b793e0de8d93d99459e316aa5387cb0f
+    m_Address: Hit the stone_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b8dee9bb69f77cb48ad851d03c0339cb
+    m_Address: Go to laptop_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba3a78454af297b45a94005f2a93be1e
+    m_Address: Oil spill_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf23afd9360657d46a47dc6acfec2087
+    m_Address: DangerZones_Violations_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c06379b970971ce488a6a19d20100a07
+    m_Address: Break the stone_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0d47019c8d34f54ba259be718d8edeb
+    m_Address: Kern_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c13d739acf415fe4787cb7b400028360
+    m_Address: Response to violations_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2de92d3f72e9f844b0b5d281d006906
+    m_Address: Launch scan_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3228d34508b70243a0f246c36cf229b
+    m_Address: Shot ditch_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c3fcd5a1997e27a4e84e684fdb52b59a
+    m_Address: Place tarpaulin_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c481896248668a340b82a45b81a980a1
+    m_Address: Lens kern with_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4a4e8eee9d674340a9e954f5bcdc0bc
+    m_Address: Drilled_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c77fccb6ad980d441a03ef4a3bdd9763
+    m_Address: Well drilling land_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c81810a009cfd61428a2f9b823ba657d
+    m_Address: Go to table_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c93e4d66e583d0344ada637fe0484ec0
+    m_Address: Oil spill detected_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9ed0a8e6546def4a9bf7329f4e1f35b
+    m_Address: Collect got samples_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cab51ed56c0fef74586fa920aba952f3
+    m_Address: Site inspection_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbac05a588b86144aa0fbd30900b10f3
+    m_Address: Kern marker fields_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc284d171f79904459bc94a421414146
+    m_Address: Select language_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ccb2aadf354a73f4dbe98d347570e734
+    m_Address: Shot pit_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce479442673f85844ae7af508d930365
+    m_Address: TransverseWaves_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ce63946c2b74f224a83ffc2a63fad9ba
+    m_Address: Get into ditch_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf320a358ce033945bcad56317409f98
+    m_Address: Well drilling sea_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d2717f12d5453b84882e9f5302fb2d8a
+    m_Address: Symbols_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d396fffe2c355444cb7a49932b4eecde
+    m_Address: Go marked location_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4e723e08897b974c9ceaf920f111821
+    m_Address: Measure outcrop azimuth_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d85e465195343a34a8b26d74add2861c
+    m_Address: Outcrop coordinates_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9477af3d397aa641915b4de8f448568
+    m_Address: Run installation_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9c39e8b82c65374fbc913915046b936
+    m_Address: Kern documentation_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dba6872aeb3021449b25a404c7f785fe
+    m_Address: Preparation for entering_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dcafc32863e4ec945a49a38a483aff01
+    m_Address: East wall_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dce5268ee493bc64f9d66e4ab7cc5c89
+    m_Address: Take a sample and lay_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de6a92c8c5e2eb442b8d4c5188df33d0
+    m_Address: Chip off sample with hammer_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df708c1788659284caece3cc2dcac4c1
+    m_Address: Shot ditch walls_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e504a5556799575489a8e14cbfd9ad3a
+    m_Address: Use XRF_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e5deee27edee2614e8069ffa89d08e5c
+    m_Address: Activate_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8be766b1bf9dae4f9d14ea964e0187b
+    m_Address: Check hammer_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e93bdffef861f2d4fa53799dcb633945
+    m_Address: Continue_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e9a5ca1c1bd2a3647a12be9f071dd68d
+    m_Address: Menu_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb3a0eb2ef9a4274eb61a0c73a3df7b1
+    m_Address: Check coordinates_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ebfa00bbcaa8c4b478cee769f54443bd
+    m_Address: Measure the length_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec78ee209ce1e794395a96c8de260f33
+    m_Address: Gamma logging_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edd046a085f0b1845b0f6161e86eee21
+    m_Address: Take outcrop picture_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: efc9e840f20e89443bca6cef4239ec7c
+    m_Address: Sand_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0ada5fba3974b94f8bbde6994c1abe7
+    m_Address: SPE-PRMS category_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f18b18f3f19cf3d49adb06ca4cd92140
+    m_Address: Install modules_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f2084d7166a02a140b922d80f7cf3429
+    m_Address: S_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f29a9cb923484d740a25a3186fb605fe
+    m_Address: Get into pit1_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f48e53e418cf01243b9215c286bfa8ad
+    m_Address: LicenseExpiredOrDateError_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f4c0622a121d5854a8e87b854f2c5eaf
+    m_Address: Interval_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f53628d175369644b8d1811b529921a9
+    m_Address: Geological hammer_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f563ac1fae8f20e469ed1cbf5369c9f8
+    m_Address: Lower oscillator_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f84ad46f365d7604f85ca75e6bfdde9b
+    m_Address: Angle of incidence_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb1b36c275b04b54ebd8f5e340f07bac
+    m_Address: Measure azimuth_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fca6d05624bc55847a1db84b8dfa0f33
+    m_Address: Pit documentation_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd6c5f3907351ed40be9a0e484f9780a
+    m_Address: Enter activation key_en-US
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en-US
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: e1bf466f0292d114aa26e93693ace87e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 35499b546fb2a7e4d87f101e4e35eb71, type: 2}
