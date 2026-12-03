@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4faa6493c3e825e47b6e94e5f6fc8ec7, type: 3}
+  m_Name: Drilling safety
+  m_EditorClassIdentifier: 
+  <EnvironmentName>k__BackingField: Office
+  <ActiontName>k__BackingField: 1 Introductory briefing
+  <Environment>k__BackingField: {fileID: 102900000, guid: c3c187b68f1193642960d5593689c2ad, type: 3}
+  <Action>k__BackingField: {fileID: 102900000, guid: 56b2310f8ee6fa64ea731c82aedfed94, type: 3}

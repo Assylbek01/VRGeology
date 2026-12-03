@@ -1,0 +1,808 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: TextLocalization Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: TextLocalization
+  m_TableCollectionNameGuidString: 2d661438635739f45b480980f3c11a28
+  m_Entries:
+  - m_Id: 1689388490754
+    m_Key: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689392685056
+    m_Key: Empty
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689392685061
+    m_Key: Next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689392685066
+    m_Key: Restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689396879368
+    m_Key: Return
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689396879376
+    m_Key: Skip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689396879379
+    m_Key: ToMenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689396879385
+    m_Key: LetsGo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689396879420
+    m_Key: Yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689401073677
+    m_Key: Congratulations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1689401073707
+    m_Key: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116505365094400
+    m_Key: Welcome
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5001608539820032
+    m_Key: Find an outcrop and approach it
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5003775388569600
+    m_Key: Break the stone with a hammer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5422602383413248
+    m_Key: Collect got samples
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5455846571134976
+    m_Key: Mark bag
+    m_Metadata:
+      m_Items: []
+  - m_Id: 5813982414917632
+    m_Key: Get into ditch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6139338032304128
+    m_Key: Geological routes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7154850782662656
+    m_Key: Draw ditch layers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7190539758882816
+    m_Key: Chip off sample with hammer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7214073373675520
+    m_Key: Get into pit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7260827943063552
+    m_Key: Ditch documentation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7260958868262912
+    m_Key: Pit documentation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7264511275978752
+    m_Key: Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7628796523073536
+    m_Key: Safety equipment
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7628918757675008
+    m_Key: Wear equip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 7917983272947712
+    m_Key: Return to menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8695054966345728
+    m_Key: Go to car
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8700594165534720
+    m_Key: Lower oscillator
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8703100945846272
+    m_Key: Lower
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8703550139027456
+    m_Key: Launch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8704319072391168
+    m_Key: Launch scan
+    m_Metadata:
+      m_Items: []
+  - m_Id: 8720299072835584
+    m_Key: Seismic survey land
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9793213121581056
+    m_Key: Outcrop coordinates
+    m_Metadata:
+      m_Items: []
+  - m_Id: 9807326820323328
+    m_Key: Save locations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10087498509340672
+    m_Key: Go marked location
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10148598097530880
+    m_Key: Go to laptop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10179381004750848
+    m_Key: Seismic survey sea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10879284324487168
+    m_Key: Take outcrop picture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11259468928143360
+    m_Key: Field modules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12264005474340864
+    m_Key: Select language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12314036717899776
+    m_Key: Activation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12314534627921920
+    m_Key: Enter activation key
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12329421219450880
+    m_Key: Activate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12337918002745344
+    m_Key: Key checking
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12340172357259264
+    m_Key: Please wait
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12363292833107968
+    m_Key: Error
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12655363670298624
+    m_Key: NetworkError
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12655546978160640
+    m_Key: IncorrectKey
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12655787664101376
+    m_Key: LicenseExpiredOrDateError
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12670889884798976
+    m_Key: SolidMinerals
+    m_Metadata:
+      m_Items: []
+  - m_Id: 12671052787372032
+    m_Key: Liquid minerals
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13076179167891456
+    m_Key: Start drilling
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13105567234150400
+    m_Key: Fill kernbox
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13374688333025280
+    m_Key: Well drilling land
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13375053631737856
+    m_Key: Well drilling sea
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13488843694166016
+    m_Key: Meter
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13495635442552832
+    m_Key: Square
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13495755525476352
+    m_Key: Well
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13495854448136192
+    m_Key: Kern
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13495859644878848
+    m_Key: Interval
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13495931585581056
+    m_Key: Drilled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13495969237848064
+    m_Key: Yield
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13500810676817920
+    m_Key: Kern marker fields
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13502993124184064
+    m_Key: Kern marker values
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13505452286562304
+    m_Key: Mark kernbox
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13743055212531712
+    m_Key: Shot ditch
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13743312033959936
+    m_Key: Shot ditch walls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13762688246239232
+    m_Key: Shot pit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13762709515554816
+    m_Key: Shot pit walls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13886514158260224
+    m_Key: Check ditch coordinates
+    m_Metadata:
+      m_Items: []
+  - m_Id: 13886866332995584
+    m_Key: Check pit coordinates
+    m_Metadata:
+      m_Items: []
+  - m_Id: 14838716213383168
+    m_Key: Measure distance beetwen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15171505391554560
+    m_Key: Calculate azimuth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15566317395529728
+    m_Key: Mark with aerosol can
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15617009711730688
+    m_Key: PlaceTheTarp
+    m_Metadata:
+      m_Items: []
+  - m_Id: 15988733573746688
+    m_Key: Inspect sample to determine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16046008422256640
+    m_Key: Scrub sample to determine
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16093561591320576
+    m_Key: Bring surface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16093852873150464
+    m_Key: Pull trigger
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16093860993323008
+    m_Key: Scanning in progress
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16094358265810944
+    m_Key: Scanning interrupted
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16094612302221312
+    m_Key: Scanning cancelled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16094841420271616
+    m_Key: Scanning successful
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16120424741097472
+    m_Key: Element
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16120704614420480
+    m_Key: Use XRF on sample
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16227740308099072
+    m_Key: Symbols
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16240531249188864
+    m_Key: Clay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16240534491385856
+    m_Key: Sand
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16240535804203008
+    m_Key: Pebble
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16240537146380288
+    m_Key: Sandstone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16240682734866432
+    m_Key: Granite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 16240702099968000
+    m_Key: Quartzite
+    m_Metadata:
+      m_Items: []
+  - m_Id: 17058815984947200
+    m_Key: Measure distance first
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18122226455855104
+    m_Key: Geological exploration(oil and gas) {text}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18122283607441408
+    m_Key: Geological exploration(mining) {text}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18122285553598464
+    m_Key: Safety precautions {text}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18123326672125952
+    m_Key: Kern documentation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 18219370802102272
+    m_Key: Watch seismic exploration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20291587784462336
+    m_Key: Go core storage
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20307262687039488
+    m_Key: Go to marked zone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20313147824033792
+    m_Key: Measure kerns
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20677186278281216
+    m_Key: Lens kern with
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20967287625502720
+    m_Key: Angle of incidence
+    m_Metadata:
+      m_Items: []
+  - m_Id: 20971227674988544
+    m_Key: Measure outcrop azimuth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21013986666500096
+    m_Key: Measure layers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21023887455309824
+    m_Key: East wall
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21255456849809408
+    m_Key: Put bag in backpack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24909744880898048
+    m_Key: Reserve volume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24912456410353664
+    m_Key: Calculate
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24982333057814528
+    m_Key: Match cards in cells
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24984315847921664
+    m_Key: Calculate reserves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24989854686400512
+    m_Key: S
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24990041307762688
+    m_Key: h
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24990283939860480
+    m_Key: "\u03D5"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24990571425845248
+    m_Key: "\u03C1"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24991230271311872
+    m_Key: A
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24991529241300992
+    m_Key: 'K '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 24995182178095104
+    m_Key: Q
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25008302187499520
+    m_Key: SPE-PRMS calculation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 25274407795707904
+    m_Key: SPE-PRMS category
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27290645799522304
+    m_Key: Observe logging
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27435772371161088
+    m_Key: Observe underground
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27439830519664640
+    m_Key: TransverseWaves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27440319160274944
+    m_Key: LongitudinalWaves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27440963136933888
+    m_Key: LambWaves
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27447022496927744
+    m_Key: Return to surface
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27467172562489344
+    m_Key: Gamma logging
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27527142423285760
+    m_Key: Sign log
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27527364356493312
+    m_Key: Sign
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27527766242119680
+    m_Key: Tasks completed
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27533969319940096
+    m_Key: Introductory briefing
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27646844000686080
+    m_Key: Violations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27647157227114496
+    m_Key: Geology table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27653664199036928
+    m_Key: Return to safe zone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27660460645044224
+    m_Key: Site inspection
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27693800794247168
+    m_Key: New Entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27693803713482752
+    m_Key: Response to violations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27699896342695936
+    m_Key: Oil spill detected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27700141407490048
+    m_Key: Oil spill
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27703565645664256
+    m_Key: Abandoned tool detected
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27703878620434432
+    m_Key: Abandoned tool
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27731327127277568
+    m_Key: Briefing complete returned
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27731711552016384
+    m_Key: Briefing complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27732384238686208
+    m_Key: Obtain permission
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27734305250889728
+    m_Key: Preparation for entering
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27737433463476224
+    m_Key: Selecting location
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27737764469559296
+    m_Key: "Outcrops \u0441oordinates"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27738216309346304
+    m_Key: Find an outcrop
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27738903533473792
+    m_Key: Take a picture
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27739360901353472
+    m_Key: Measure azimuth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27739774057074688
+    m_Key: Measure distance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27740098729758720
+    m_Key: Break the stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27740565559988224
+    m_Key: Inspect sample
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27740927209656320
+    m_Key: Scrub sample
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27741253987880960
+    m_Key: Use XRF
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27741481788919808
+    m_Key: Collect samples
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27741883498385408
+    m_Key: Mark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27742178743832576
+    m_Key: Put in backpack
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27742871630270464
+    m_Key: Check coordinates
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27743124093816832
+    m_Key: Shot ditch1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27743592610156544
+    m_Key: Get into ditch1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27743841579847680
+    m_Key: Draw layers
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27744095683366912
+    m_Key: Measure height
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27744469106446336
+    m_Key: Make mark
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27744968828407808
+    m_Key: Place tarpaulin
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27745327726612480
+    m_Key: Chip off sample
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27746564555558912
+    m_Key: Get into pit1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27747393580716032
+    m_Key: Run installation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27747745763840000
+    m_Key: Fill box
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27748464625602560
+    m_Key: Go to zone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27749075509202944
+    m_Key: Measure the length
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27749470067380224
+    m_Key: Lens kern
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27749943151316992
+    m_Key: Observe
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27750278888574976
+    m_Key: Go underground
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27751747649949696
+    m_Key: Install modules
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27751979506880512
+    m_Key: Go to car1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27752165067083776
+    m_Key: Lower oscillator1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27752405010632704
+    m_Key: Launch scan1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27752607981391872
+    m_Key: Go to table
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27754643179327488
+    m_Key: Match cards
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27755175302287360
+    m_Key: Select category
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27818731272032256
+    m_Key: Check handle and head
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27818878294970368
+    m_Key: Check hammer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27822956425138176
+    m_Key: Take a sample and lay
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27822959109492736
+    m_Key: Take a sample
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27827773683945472
+    m_Key: Do not hold sample
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27832437041156096
+    m_Key: Hit the stone right angle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27832656231288832
+    m_Key: Hit the stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27853387212148736
+    m_Key: DangerZones_Violations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27853508305899520
+    m_Key: GasConcentration
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27853510549852160
+    m_Key: StartAnalyse
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27853538471333888
+    m_Key: CheckAir_Violations
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27871968171806720
+    m_Key: Geological hammer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 27883467653140480
+    m_Key: Drilling safety
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1838624267606425858
+  references:
+    version: 2
+    RefIds:
+    - rid: 1838624267606425858
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1751369872599
